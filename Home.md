@@ -1,0 +1,1 @@
+> The Clash wiki has moved to https://windspiritsr.github.io/clash/.
